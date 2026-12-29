@@ -1,0 +1,12 @@
+{
+  "name": "linkedin-ads-by-adplug",
+  "version": "1.0.0",
+  "description": "Manage and optimise LinkedIn Ads from a chat. See which job titles, seniorities and companies you reached, check cost per lead, look up competitors' ads and make campaign changes.",
+  "mcpServers": {
+    "adplug-linkedin-ads": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/linkedin-ads"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

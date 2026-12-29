@@ -1,4 +1,4 @@
-# LinkedIn Ads MCP by AdPlug, for Grok Bot and Cursor
+# LinkedIn Ads MCP by AdPlug, for Grok Bot, Cursor and Gemini CLI
 
 AdPlug is a hosted MCP server that safely connects LinkedIn Ads to Grok Bot and Cursor.
 
@@ -29,6 +29,26 @@ Add `https://api.adplug.app/mcp/linkedin-ads` as a server in Cursor's MCP settin
 ```
 
 The first time you connect, a browser tab opens on AdPlug's sign-in. Sign in, or create a free account, and click **Approve**.
+
+## Install in Gemini CLI
+
+Run this in your terminal, not inside a Gemini CLI session:
+
+```bash
+gemini extensions install https://github.com/adplug-app/adplug-linkedin-ads-plugin
+```
+
+Then start Gemini CLI (restart it if it was already open) and run:
+
+```
+/mcp auth adplug-linkedin-ads
+```
+
+Gemini CLI asks before it opens the sign-in page. The address it shows ends in `supabase.co`, which is AdPlug's sign-in provider. Choose **Yes** and a browser tab opens on AdPlug's sign-in. Sign in, or create a free account, and click **Approve**.
+
+You need an AdPlug account (a free one is enough to start) and LinkedIn Ads connected at [adplug.app/dashboard/connections](https://adplug.app/dashboard/connections?utm_source=gemini-cli&utm_medium=referral&utm_campaign=gemini-extension&utm_content=linkedin-ads).
+
+Gemini CLI uses two files from this repo: `gemini-extension.json`, which has the server address, and `GEMINI.md`, which tells Gemini to find the right account first, then show you a change and wait for your yes before making it.
 
 ## What you need
 
